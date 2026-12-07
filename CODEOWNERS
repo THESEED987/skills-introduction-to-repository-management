@@ -1,0 +1,7 @@
+# Core functionality
+/src/app.py @THESEED987
+/src/backend/database.py @THESEED987
+/src/backend/routers/auth.py @THESEED987
+
+# Frontend
+/src/static/ @THESEED987
